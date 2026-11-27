@@ -229,7 +229,7 @@
         const c = S.roster.cells[e.id][d];
         const gap = c.s !== 'W' && ps.some((p) => gapSet.has(`${p.id}|${d}`));
         const cv = c.s === 'W' && coverSet.has(`${e.id}|${d}`);
-        const tip = `${e.name} · ${fmt(d)} · ${STATUS_LABEL[c.s]}${c.locked ? ' · locked (manual)' : ''}${gap ? ' · causing SLA gap' : ''}${cv ? ' · cross-covering' : ''} — click to cycle, Shift+click to unlock`;
+        const tip = `${e.name} · ${fmt(d)} · ${STATUS_LABEL[c.s]}${c.locked ? ' · locked (manual)' : ''}${gap ? ' · causing SLA gap' : ''}${cv ? ' · cross-covering' : ''} — click to choose status`;
         return `<td class="cell ${c.s}${gap ? ' gapcause' : ''}${cv ? ' cover' : ''}" data-e="${e.id}" data-d="${d}" title="${esc(tip)}">${SHOW[c.s]}${c.locked ? '<span class="lock">🔒</span>' : ''}</td>`;
       }).join('')}</tr>`;
     };
@@ -297,11 +297,27 @@
     $('#matrix').onclick = (ev) => {
       const td = ev.target.closest('td.cell');
       if (!td) return;
+      ev.stopPropagation();
+      document.querySelectorAll('.og-cell-menu').forEach((m) => m.remove());
       const { e, d } = td.dataset;
-      if (ev.shiftKey) return mutate('PUT', '/api/cell', { empId: e, date: d, unlock: true }, 'Cell unlocked');
-      const cur = S.roster.cells[e][d].s;
-      const next = CYCLE[(CYCLE.indexOf(cur) + 1) % CYCLE.length];
-      mutate('PUT', '/api/cell', { empId: e, date: d, status: next }, `${emp(e).name} · ${fmt(d)} → ${STATUS_LABEL[next]} (locked)`);
+      const cell = S.roster.cells[e][d];
+      const rect = td.getBoundingClientRect();
+      const menu = document.createElement('div');
+      menu.className = 'og-cell-menu';
+      menu.style.top = Math.min(window.innerHeight - 230, rect.bottom + 4) + 'px';
+      menu.style.left = Math.min(window.innerWidth - 175, rect.left) + 'px';
+      menu.innerHTML = CYCLE.map((st) => `<button data-st="${st}" class="${cell.s === st ? 'active' : ''}"><span>${STATUS_LABEL[st]}</span><b>${SHOW[st]}</b></button>`).join('')
+        + (cell.locked ? `<button data-unlock="1" style="border-top:1px solid #334155;margin-top:2px;color:#fbbf24"><span>Unlock Cell</span><b>🔓</b></button>` : '');
+      document.body.appendChild(menu);
+      menu.onclick = (mev) => {
+        mev.stopPropagation();
+        const btn = mev.target.closest('button');
+        if (!btn) return;
+        menu.remove();
+        if (btn.dataset.unlock) return mutate('PUT', '/api/cell', { empId: e, date: d, unlock: true }, 'Cell unlocked');
+        mutate('PUT', '/api/cell', { empId: e, date: d, status: btn.dataset.st }, `${emp(e).name} · ${fmt(d)} → ${STATUS_LABEL[btn.dataset.st]} (locked)`);
+      };
+      setTimeout(() => document.addEventListener('click', () => menu.remove(), { once: true }), 0);
     };
     $('#r-csv').onclick = () => exportGrid(emps, procs, 'csv');
     $('#r-xls').onclick = () => exportGrid(emps, procs, 'xls');
