@@ -537,41 +537,75 @@
 
   /* ---------------- Wiring ---------------- */
   function bind() {
+    const savedTheme = localStorage.getItem('og-theme') || 'dark';
+    document.body.dataset.theme = savedTheme;
+    const themeBtn = $('#btn-theme');
+    if (themeBtn) {
+      themeBtn.textContent = savedTheme === 'dark' ? '☀ Light' : '🌙 Dark';
+      themeBtn.onclick = () => {
+        const next = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.body.dataset.theme = next;
+        localStorage.setItem('og-theme', next);
+        themeBtn.textContent = next === 'dark' ? '☀ Light' : '🌙 Dark';
+        toast(`Switched to ${next === 'dark' ? 'Dark' : 'Light'} mode`);
+      };
+    }
+
     if ($('#nav')) {
-      $('#nav').onclick = (ev) => { const b = ev.target.closest('[data-view]'); if (b) { if (b.dataset.view === 'conflicts') ui.dateFilter = null; go(b.dataset.view); } };
+      $('#nav').onclick = (ev) => {
+        const b = ev.target.closest('[data-view]');
+        if (b) {
+          if (b.dataset.view === 'conflicts') ui.dateFilter = null;
+          go(b.dataset.view);
+        }
+      };
     }
+
     if ($('#actor')) {
-      $('#actor').onchange = (ev) => { ui.actor = ev.target.value; localStorage.setItem('sr-actor', ui.actor); render(); toast(`Acting as ${ev.target.selectedOptions[0].text}`); };
+      $('#actor').onchange = (ev) => {
+        ui.actor = ev.target.value;
+        localStorage.setItem('sr-actor', ui.actor);
+        render();
+        toast(`Acting as ${ev.target.selectedOptions[0].text}`);
+      };
     }
-    const handleGenerate = () => mutate('POST', '/api/generate', { month: $('#month')?.value || ui.month, strategy: $('#strategy')?.value || 'balanced' }, 'Roster generated — manual locks preserved');
-    const handleReset = () => { if (confirm('Reset all sample data, clear manual locks and regenerate?')) mutate('POST', '/api/reset', { month: $('#month')?.value || ui.month }, 'Sample data reset'); };
-    if ($('#btn-generate')) $('#btn-generate').onclick = handleGenerate;
-    if ($('#btn-reset')) $('#btn-reset').onclick = handleReset;
+
+    const handleGenerate = () =>
+      mutate('POST', '/api/generate', {
+        month: $('#month')?.value || S.roster.month,
+        strategy: $('#strategy')?.value || 'balanced'
+      }, 'Roster generated — manual locks preserved');
+
+    const handleReset = () => {
+      if (confirm('Reset all sample data, clear manual locks and regenerate?')) {
+        mutate('POST', '/api/reset', { month: $('#month')?.value || S.roster.month }, 'Sample data reset');
+      }
+    };
+
     if ($('#view')) {
       $('#view').addEventListener('click', (ev) => {
         if (ev.target.closest('#btn-generate')) handleGenerate();
         if (ev.target.closest('#btn-reset')) handleReset();
-    const savedTheme = localStorage.getItem('og-theme') || 'dark';
- document.body.dataset.theme = savedTheme;
- const themeBtn = $('#btn-theme');
- if (themeBtn) {
-   themeBtn.textContent = savedTheme === 'dark' ? '☀ Light' : '🌙 Dark';
-   themeBtn.onclick = () => {
-     const next = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
-     document.body.dataset.theme = next;
-     localStorage.setItem('og-theme', next);
-     themeBtn.textContent = next === 'dark' ? '☀ Light' : '🌙 Dark';
-   };
- }
       });
     }
+
     if ($('#btn-audit')) {
-      $('#btn-audit').onclick = () => { $('#drawer')?.classList.remove('hidden'); $('#drawer-backdrop')?.classList.remove('hidden'); renderAudit(); };
+      $('#btn-audit').onclick = () => {
+        $('#drawer')?.classList.remove('hidden');
+        $('#drawer-backdrop')?.classList.remove('hidden');
+        renderAudit();
+      };
     }
-    const closeDrawer = () => { $('#drawer')?.classList.add('hidden'); $('#drawer-backdrop')?.classList.add('hidden'); };
+
+    const closeDrawer = () => {
+      $('#drawer')?.classList.add('hidden');
+      $('#drawer-backdrop')?.classList.add('hidden');
+    };
     if ($('#drawer-close')) $('#drawer-close').onclick = closeDrawer;
     if ($('#drawer-backdrop')) $('#drawer-backdrop').onclick = closeDrawer;
-    document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { closeDrawer(); } });
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape') closeDrawer();
+    });
   }
 
   async function boot() {
