@@ -1,0 +1,6897 @@
+{
+  "version": 2,
+  "meta": {
+    "seededAt": "2026-11-26T18:13:04.898Z",
+    "author": "Rutuja Tanaji Harugade",
+    "demo": {
+      "empId": "E13",
+      "from": "2026-12-09",
+      "to": "2026-12-10",
+      "type": "L"
+    }
+  },
+  "pods": [
+    {
+      "id": "POD_A",
+      "name": "Pod Alpha",
+      "leadId": "E01"
+    },
+    {
+      "id": "POD_B",
+      "name": "Pod Bravo",
+      "leadId": "E10"
+    },
+    {
+      "id": "POD_C",
+      "name": "Pod Charlie",
+      "leadId": "E17"
+    },
+    {
+      "id": "POD_D",
+      "name": "Pod Delta",
+      "leadId": "E26"
+    }
+  ],
+  "employees": [
+    {
+      "id": "E01",
+      "name": "Aarav Mehta",
+      "podId": "POD_A",
+      "role": "Pod Lead",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E02",
+      "name": "Ishita Rao",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E03",
+      "name": "Kabir Shah",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        1
+      ]
+    },
+    {
+      "id": "E04",
+      "name": "Meera Iyer",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "E05",
+      "name": "Rohan Kulkarni",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        3
+      ]
+    },
+    {
+      "id": "E06",
+      "name": "Sneha Pillai",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        5
+      ]
+    },
+    {
+      "id": "E07",
+      "name": "Vikram Desai",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        2
+      ]
+    },
+    {
+      "id": "E08",
+      "name": "Ananya Joshi",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E09",
+      "name": "Dev Malhotra",
+      "podId": "POD_A",
+      "role": "Associate",
+      "preferredOff": [
+        4
+      ]
+    },
+    {
+      "id": "E10",
+      "name": "Priya Nair",
+      "podId": "POD_B",
+      "role": "Pod Lead",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E11",
+      "name": "Arjun Reddy",
+      "podId": "POD_B",
+      "role": "Associate",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E12",
+      "name": "Kavya Menon",
+      "podId": "POD_B",
+      "role": "Associate",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E13",
+      "name": "Siddharth Bose",
+      "podId": "POD_B",
+      "role": "Associate",
+      "preferredOff": [
+        1
+      ]
+    },
+    {
+      "id": "E14",
+      "name": "Tanvi Gupta",
+      "podId": "POD_B",
+      "role": "Associate",
+      "preferredOff": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "E15",
+      "name": "Nikhil Verma",
+      "podId": "POD_B",
+      "role": "Associate",
+      "preferredOff": [
+        3
+      ]
+    },
+    {
+      "id": "E16",
+      "name": "Pooja Sharma",
+      "podId": "POD_B",
+      "role": "Associate",
+      "preferredOff": [
+        5
+      ]
+    },
+    {
+      "id": "E17",
+      "name": "Rahul Chatterjee",
+      "podId": "POD_C",
+      "role": "Pod Lead",
+      "preferredOff": [
+        2
+      ]
+    },
+    {
+      "id": "E18",
+      "name": "Divya Krishnan",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E19",
+      "name": "Aditya Singh",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        4
+      ]
+    },
+    {
+      "id": "E20",
+      "name": "Neha Kapoor",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E21",
+      "name": "Varun Patel",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E22",
+      "name": "Ritika Saxena",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E23",
+      "name": "Manish Yadav",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        1
+      ]
+    },
+    {
+      "id": "E24",
+      "name": "Shruti Pandey",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "E25",
+      "name": "Harsh Agarwal",
+      "podId": "POD_C",
+      "role": "Associate",
+      "preferredOff": [
+        3
+      ]
+    },
+    {
+      "id": "E26",
+      "name": "Sanjana Bhat",
+      "podId": "POD_D",
+      "role": "Pod Lead",
+      "preferredOff": [
+        5
+      ]
+    },
+    {
+      "id": "E27",
+      "name": "Karan Thakur",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        2
+      ]
+    },
+    {
+      "id": "E28",
+      "name": "Isha Banerjee",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E29",
+      "name": "Yash Jain",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        4
+      ]
+    },
+    {
+      "id": "E30",
+      "name": "Aditi Mishra",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E31",
+      "name": "Omkar Pawar",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        0
+      ]
+    },
+    {
+      "id": "E32",
+      "name": "Simran Kaur",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        6
+      ]
+    },
+    {
+      "id": "E33",
+      "name": "Tejas Naik",
+      "podId": "POD_D",
+      "role": "Associate",
+      "preferredOff": [
+        1
+      ]
+    },
+    {
+      "id": "E34",
+      "name": "Zoya Qureshi",
+      "podId": null,
+      "role": "Floater",
+      "preferredOff": [
+        0,
+        6
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "B01",
+      "name": "Velvet Vogue",
+      "podId": "POD_A"
+    },
+    {
+      "id": "B02",
+      "name": "Nimbus Naturals",
+      "podId": "POD_A"
+    },
+    {
+      "id": "B03",
+      "name": "Kora Kitchen",
+      "podId": "POD_A"
+    },
+    {
+      "id": "B04",
+      "name": "BrewBox",
+      "podId": "POD_A"
+    },
+    {
+      "id": "B05",
+      "name": "Saffron Skin",
+      "podId": "POD_A"
+    },
+    {
+      "id": "B06",
+      "name": "Loom & Lace",
+      "podId": "POD_A"
+    },
+    {
+      "id": "B07",
+      "name": "UrbanBrew",
+      "podId": "POD_B"
+    },
+    {
+      "id": "B08",
+      "name": "PetPal",
+      "podId": "POD_B"
+    },
+    {
+      "id": "B09",
+      "name": "Zing Snacks",
+      "podId": "POD_B"
+    },
+    {
+      "id": "B10",
+      "name": "AquaPure",
+      "podId": "POD_B"
+    },
+    {
+      "id": "B11",
+      "name": "Trail Theory",
+      "podId": "POD_B"
+    },
+    {
+      "id": "B12",
+      "name": "PeakFuel",
+      "podId": "POD_C"
+    },
+    {
+      "id": "B13",
+      "name": "Minty Oral",
+      "podId": "POD_C"
+    },
+    {
+      "id": "B14",
+      "name": "Hearth Home",
+      "podId": "POD_C"
+    },
+    {
+      "id": "B15",
+      "name": "Bloom Basics",
+      "podId": "POD_C"
+    },
+    {
+      "id": "B16",
+      "name": "Pulse Fit",
+      "podId": "POD_C"
+    },
+    {
+      "id": "B17",
+      "name": "Craft Cocoa",
+      "podId": "POD_C"
+    },
+    {
+      "id": "B18",
+      "name": "GlowTheory",
+      "podId": "POD_D"
+    },
+    {
+      "id": "B19",
+      "name": "Little Sprout",
+      "podId": "POD_D"
+    },
+    {
+      "id": "B20",
+      "name": "Ember Candles",
+      "podId": "POD_D"
+    },
+    {
+      "id": "B21",
+      "name": "Nomad Bags",
+      "podId": "POD_D"
+    },
+    {
+      "id": "B22",
+      "name": "Verde Greens",
+      "podId": "POD_D"
+    }
+  ],
+  "processes": [
+    {
+      "id": "PR01",
+      "brandId": "B01",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 2,
+      "assigned": [
+        "E02",
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "PR02",
+      "brandId": "B01",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E04"
+      ]
+    },
+    {
+      "id": "PR03",
+      "brandId": "B02",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E05"
+      ]
+    },
+    {
+      "id": "PR04",
+      "brandId": "B02",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E05"
+      ]
+    },
+    {
+      "id": "PR05",
+      "brandId": "B03",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E06"
+      ]
+    },
+    {
+      "id": "PR06",
+      "brandId": "B03",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E06"
+      ]
+    },
+    {
+      "id": "PR07",
+      "brandId": "B04",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E07"
+      ]
+    },
+    {
+      "id": "PR08",
+      "brandId": "B04",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E07"
+      ]
+    },
+    {
+      "id": "PR09",
+      "brandId": "B05",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E08"
+      ]
+    },
+    {
+      "id": "PR10",
+      "brandId": "B05",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E08"
+      ]
+    },
+    {
+      "id": "PR11",
+      "brandId": "B06",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E09"
+      ]
+    },
+    {
+      "id": "PR12",
+      "brandId": "B06",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E09"
+      ]
+    },
+    {
+      "id": "PR13",
+      "brandId": "B07",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E11"
+      ]
+    },
+    {
+      "id": "PR14",
+      "brandId": "B07",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E12"
+      ]
+    },
+    {
+      "id": "PR15",
+      "brandId": "B08",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E13"
+      ]
+    },
+    {
+      "id": "PR16",
+      "brandId": "B08",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E13"
+      ]
+    },
+    {
+      "id": "PR17",
+      "brandId": "B09",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E14"
+      ]
+    },
+    {
+      "id": "PR18",
+      "brandId": "B09",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E14"
+      ]
+    },
+    {
+      "id": "PR19",
+      "brandId": "B10",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E15"
+      ]
+    },
+    {
+      "id": "PR20",
+      "brandId": "B10",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E15"
+      ]
+    },
+    {
+      "id": "PR21",
+      "brandId": "B11",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E16"
+      ]
+    },
+    {
+      "id": "PR22",
+      "brandId": "B11",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E16"
+      ]
+    },
+    {
+      "id": "PR23",
+      "brandId": "B12",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 2,
+      "assigned": [
+        "E18",
+        "E19"
+      ]
+    },
+    {
+      "id": "PR24",
+      "brandId": "B12",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E20"
+      ]
+    },
+    {
+      "id": "PR25",
+      "brandId": "B13",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E21"
+      ]
+    },
+    {
+      "id": "PR26",
+      "brandId": "B13",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E21"
+      ]
+    },
+    {
+      "id": "PR27",
+      "brandId": "B14",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E22"
+      ]
+    },
+    {
+      "id": "PR28",
+      "brandId": "B14",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E22"
+      ]
+    },
+    {
+      "id": "PR29",
+      "brandId": "B15",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E23"
+      ]
+    },
+    {
+      "id": "PR30",
+      "brandId": "B15",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E23"
+      ]
+    },
+    {
+      "id": "PR31",
+      "brandId": "B16",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E24"
+      ]
+    },
+    {
+      "id": "PR32",
+      "brandId": "B16",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E24"
+      ]
+    },
+    {
+      "id": "PR33",
+      "brandId": "B17",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E25"
+      ]
+    },
+    {
+      "id": "PR34",
+      "brandId": "B17",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E25"
+      ]
+    },
+    {
+      "id": "PR35",
+      "brandId": "B18",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E27",
+        "E28"
+      ]
+    },
+    {
+      "id": "PR36",
+      "brandId": "B18",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E29"
+      ]
+    },
+    {
+      "id": "PR37",
+      "brandId": "B19",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E30"
+      ]
+    },
+    {
+      "id": "PR38",
+      "brandId": "B19",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E30"
+      ]
+    },
+    {
+      "id": "PR39",
+      "brandId": "B20",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E31"
+      ]
+    },
+    {
+      "id": "PR40",
+      "brandId": "B20",
+      "name": "Abandoned Cart Conversions",
+      "code": "ACC",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E31"
+      ]
+    },
+    {
+      "id": "PR41",
+      "brandId": "B21",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E32"
+      ]
+    },
+    {
+      "id": "PR42",
+      "brandId": "B21",
+      "name": "NDR Management",
+      "code": "NDR",
+      "rule": "skip_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E32"
+      ]
+    },
+    {
+      "id": "PR43",
+      "brandId": "B22",
+      "name": "Customer Support",
+      "code": "CS",
+      "rule": "365_days",
+      "minStaff": 1,
+      "assigned": [
+        "E33"
+      ]
+    },
+    {
+      "id": "PR44",
+      "brandId": "B22",
+      "name": "Retention",
+      "code": "RET",
+      "rule": "skip_sundays_and_holidays",
+      "minStaff": 1,
+      "assigned": [
+        "E33"
+      ]
+    }
+  ],
+  "holidays": [
+    {
+      "date": "2026-01-26",
+      "name": "Republic Day"
+    },
+    {
+      "date": "2026-03-04",
+      "name": "Holi"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2026-10-02",
+      "name": "Gandhi Jayanti"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Diwali"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-01-26",
+      "name": "Republic Day"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "LV_0c0e6435",
+      "empId": "E05",
+      "from": "2026-12-14",
+      "to": "2026-12-14",
+      "type": "L",
+      "note": "Pod Alpha offsite training"
+    },
+    {
+      "id": "LV_dc5fa240",
+      "empId": "E06",
+      "from": "2026-12-14",
+      "to": "2026-12-14",
+      "type": "L",
+      "note": "Pod Alpha offsite training"
+    },
+    {
+      "id": "LV_2afac769",
+      "empId": "E07",
+      "from": "2026-12-14",
+      "to": "2026-12-14",
+      "type": "L",
+      "note": "Pod Alpha offsite training"
+    },
+    {
+      "id": "LV_160a9ed3",
+      "empId": "E08",
+      "from": "2026-12-14",
+      "to": "2026-12-14",
+      "type": "L",
+      "note": "Pod Alpha offsite training"
+    },
+    {
+      "id": "LV_56919cf1",
+      "empId": "E01",
+      "from": "2026-12-14",
+      "to": "2026-12-15",
+      "type": "L",
+      "note": "Pod lead offsite"
+    },
+    {
+      "id": "LV_44784cdd",
+      "empId": "E02",
+      "from": "2026-12-21",
+      "to": "2026-12-21",
+      "type": "L",
+      "note": "Planned leave"
+    },
+    {
+      "id": "LV_b322b3d9",
+      "empId": "E03",
+      "from": "2026-12-21",
+      "to": "2026-12-21",
+      "type": "L",
+      "note": "Planned leave"
+    },
+    {
+      "id": "LV_8022bde7",
+      "empId": "E34",
+      "from": "2026-12-21",
+      "to": "2026-12-21",
+      "type": "C",
+      "note": "Comp-off for Diwali shift"
+    },
+    {
+      "id": "LV_20eda151",
+      "empId": "E14",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "type": "L",
+      "note": "Family function"
+    },
+    {
+      "id": "LV_da621a6e",
+      "empId": "E31",
+      "from": "2026-12-28",
+      "to": "2026-12-30",
+      "type": "L",
+      "note": "Year-end vacation"
+    },
+    {
+      "id": "LV_f2ad13e0",
+      "empId": "E21",
+      "from": "2026-12-08",
+      "to": "2026-12-08",
+      "type": "C",
+      "note": "Comp-off"
+    }
+  ],
+  "locks": {},
+  "roster": {
+    "month": "2026-12",
+    "strategy": "balanced",
+    "cells": {
+      "E01": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E02": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E03": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E04": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E05": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E06": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E07": {
+        "2026-12-01": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E08": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E09": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E10": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E11": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E12": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E13": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E14": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E15": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E16": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E17": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E18": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E19": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E20": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E21": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "C",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E22": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E23": {
+        "2026-12-01": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E24": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E25": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E26": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E27": {
+        "2026-12-01": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E28": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E29": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E30": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E31": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "L",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E32": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "H",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E33": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      },
+      "E34": {
+        "2026-12-01": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-02": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-03": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-04": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-05": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-06": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-07": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-08": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-09": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-10": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-11": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-12": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-13": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-14": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-15": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-16": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-17": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-18": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-19": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-20": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-21": {
+          "s": "C",
+          "locked": false
+        },
+        "2026-12-22": {
+          "s": "WO",
+          "locked": false
+        },
+        "2026-12-23": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-24": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-25": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-26": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-27": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-28": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-29": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-30": {
+          "s": "W",
+          "locked": false
+        },
+        "2026-12-31": {
+          "s": "W",
+          "locked": false
+        }
+      }
+    },
+    "crossCovers": [
+      {
+        "id": "CV_3c629653",
+        "date": "2026-12-01",
+        "processId": "PR07",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.915Z"
+      },
+      {
+        "id": "CV_0f1deac1",
+        "date": "2026-12-01",
+        "processId": "PR08",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.915Z"
+      },
+      {
+        "id": "CV_77e6ec70",
+        "date": "2026-12-01",
+        "processId": "PR29",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_0302847c",
+        "date": "2026-12-01",
+        "processId": "PR30",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_9e78d440",
+        "date": "2026-12-02",
+        "processId": "PR03",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_2deecbf8",
+        "date": "2026-12-02",
+        "processId": "PR04",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_11837762",
+        "date": "2026-12-02",
+        "processId": "PR19",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_f95193a1",
+        "date": "2026-12-02",
+        "processId": "PR20",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_5fad737a",
+        "date": "2026-12-02",
+        "processId": "PR33",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_44dedbd6",
+        "date": "2026-12-02",
+        "processId": "PR34",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_c245a2ec",
+        "date": "2026-12-02",
+        "processId": "PR43",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_26b04b5f",
+        "date": "2026-12-02",
+        "processId": "PR44",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_e61662d8",
+        "date": "2026-12-03",
+        "processId": "PR17",
+        "brandId": "B09",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_f44e2efa",
+        "date": "2026-12-03",
+        "processId": "PR18",
+        "brandId": "B09",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_29d47c7c",
+        "date": "2026-12-03",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_e67e7e01",
+        "date": "2026-12-03",
+        "processId": "PR36",
+        "brandId": "B18",
+        "empId": "E28",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_ef644ed1",
+        "date": "2026-12-04",
+        "processId": "PR05",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.916Z"
+      },
+      {
+        "id": "CV_bde444a2",
+        "date": "2026-12-04",
+        "processId": "PR06",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_ad06c5f2",
+        "date": "2026-12-04",
+        "processId": "PR17",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_f6648e5f",
+        "date": "2026-12-04",
+        "processId": "PR18",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_bb18f1ad",
+        "date": "2026-12-04",
+        "processId": "PR21",
+        "brandId": "B11",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_f730b343",
+        "date": "2026-12-04",
+        "processId": "PR22",
+        "brandId": "B11",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_3e9e3ba7",
+        "date": "2026-12-05",
+        "processId": "PR01",
+        "brandId": "B01",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_551f4364",
+        "date": "2026-12-05",
+        "processId": "PR02",
+        "brandId": "B01",
+        "empId": "E03",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_e499efda",
+        "date": "2026-12-05",
+        "processId": "PR15",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_948fb703",
+        "date": "2026-12-05",
+        "processId": "PR16",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_ae467b1d",
+        "date": "2026-12-05",
+        "processId": "PR24",
+        "brandId": "B12",
+        "empId": "E19",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_2e28dbb2",
+        "date": "2026-12-05",
+        "processId": "PR27",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_a0af55ec",
+        "date": "2026-12-05",
+        "processId": "PR28",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_5801a778",
+        "date": "2026-12-05",
+        "processId": "PR41",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_80ad77c9",
+        "date": "2026-12-05",
+        "processId": "PR42",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.917Z"
+      },
+      {
+        "id": "CV_e2545c28",
+        "date": "2026-12-06",
+        "processId": "PR09",
+        "brandId": "B05",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_73672b92",
+        "date": "2026-12-06",
+        "processId": "PR10",
+        "brandId": "B05",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_074b6a73",
+        "date": "2026-12-06",
+        "processId": "PR13",
+        "brandId": "B07",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_84f64a85",
+        "date": "2026-12-06",
+        "processId": "PR17",
+        "brandId": "B09",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_5baebf45",
+        "date": "2026-12-06",
+        "processId": "PR18",
+        "brandId": "B09",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_85e7a676",
+        "date": "2026-12-06",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_0cd8d714",
+        "date": "2026-12-06",
+        "processId": "PR31",
+        "brandId": "B16",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_b810d77f",
+        "date": "2026-12-06",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_f88fca6d",
+        "date": "2026-12-07",
+        "processId": "PR15",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_4e2c7dc5",
+        "date": "2026-12-07",
+        "processId": "PR16",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_798aa681",
+        "date": "2026-12-07",
+        "processId": "PR29",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_de2bd721",
+        "date": "2026-12-07",
+        "processId": "PR30",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_7db9e599",
+        "date": "2026-12-07",
+        "processId": "PR43",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_a1b36e1f",
+        "date": "2026-12-07",
+        "processId": "PR44",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_f9563e5b",
+        "date": "2026-12-08",
+        "processId": "PR07",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.918Z"
+      },
+      {
+        "id": "CV_cd30f7f9",
+        "date": "2026-12-08",
+        "processId": "PR08",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_f503cede",
+        "date": "2026-12-08",
+        "processId": "PR25",
+        "brandId": "B13",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_94540882",
+        "date": "2026-12-08",
+        "processId": "PR26",
+        "brandId": "B13",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_fe936af3",
+        "date": "2026-12-09",
+        "processId": "PR03",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_a0612132",
+        "date": "2026-12-09",
+        "processId": "PR04",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_7638a788",
+        "date": "2026-12-09",
+        "processId": "PR19",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_d76602ff",
+        "date": "2026-12-09",
+        "processId": "PR20",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_0ca991dc",
+        "date": "2026-12-09",
+        "processId": "PR33",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_ee8005b3",
+        "date": "2026-12-09",
+        "processId": "PR34",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_ab7cca81",
+        "date": "2026-12-10",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_e08345a5",
+        "date": "2026-12-10",
+        "processId": "PR36",
+        "brandId": "B18",
+        "empId": "E28",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_e0fb3a9c",
+        "date": "2026-12-11",
+        "processId": "PR05",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_4634a55f",
+        "date": "2026-12-11",
+        "processId": "PR06",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.919Z"
+      },
+      {
+        "id": "CV_669607ff",
+        "date": "2026-12-11",
+        "processId": "PR21",
+        "brandId": "B11",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_139855dd",
+        "date": "2026-12-11",
+        "processId": "PR22",
+        "brandId": "B11",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_70e10de9",
+        "date": "2026-12-12",
+        "processId": "PR17",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_c2b3c110",
+        "date": "2026-12-12",
+        "processId": "PR18",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_219aa867",
+        "date": "2026-12-12",
+        "processId": "PR24",
+        "brandId": "B12",
+        "empId": "E19",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_cadf5ecc",
+        "date": "2026-12-12",
+        "processId": "PR27",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_6a882bff",
+        "date": "2026-12-12",
+        "processId": "PR28",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_bc2a1c5b",
+        "date": "2026-12-12",
+        "processId": "PR41",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_ea665863",
+        "date": "2026-12-12",
+        "processId": "PR42",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_5e7b5212",
+        "date": "2026-12-13",
+        "processId": "PR02",
+        "brandId": "B01",
+        "empId": "E02",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_25b92b03",
+        "date": "2026-12-13",
+        "processId": "PR09",
+        "brandId": "B05",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_19588801",
+        "date": "2026-12-13",
+        "processId": "PR10",
+        "brandId": "B05",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_08a2ff17",
+        "date": "2026-12-13",
+        "processId": "PR13",
+        "brandId": "B07",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_b79a8923",
+        "date": "2026-12-13",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_fdf03c7a",
+        "date": "2026-12-13",
+        "processId": "PR31",
+        "brandId": "B16",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.920Z"
+      },
+      {
+        "id": "CV_3e6df128",
+        "date": "2026-12-13",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_6e274b62",
+        "date": "2026-12-14",
+        "processId": "PR03",
+        "brandId": "B02",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_d676c724",
+        "date": "2026-12-14",
+        "processId": "PR04",
+        "brandId": "B02",
+        "empId": "E34",
+        "mode": "auto",
+        "tier": "Cross-Pod Floater",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_8def1277",
+        "date": "2026-12-14",
+        "processId": "PR15",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_5f998df6",
+        "date": "2026-12-14",
+        "processId": "PR16",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_cd5634cd",
+        "date": "2026-12-14",
+        "processId": "PR29",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_c8632558",
+        "date": "2026-12-14",
+        "processId": "PR30",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_8b6bbee3",
+        "date": "2026-12-14",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_a322ebf4",
+        "date": "2026-12-14",
+        "processId": "PR40",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.921Z"
+      },
+      {
+        "id": "CV_9500fd2d",
+        "date": "2026-12-16",
+        "processId": "PR03",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_805917c9",
+        "date": "2026-12-16",
+        "processId": "PR04",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_675e8b2e",
+        "date": "2026-12-16",
+        "processId": "PR19",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_ef790ee0",
+        "date": "2026-12-16",
+        "processId": "PR20",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_3e749818",
+        "date": "2026-12-16",
+        "processId": "PR33",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_f4fd62c2",
+        "date": "2026-12-16",
+        "processId": "PR34",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_95624d98",
+        "date": "2026-12-16",
+        "processId": "PR43",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_1a92c3b1",
+        "date": "2026-12-16",
+        "processId": "PR44",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_6defe018",
+        "date": "2026-12-17",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_0e40d707",
+        "date": "2026-12-17",
+        "processId": "PR36",
+        "brandId": "B18",
+        "empId": "E28",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.922Z"
+      },
+      {
+        "id": "CV_34fd6873",
+        "date": "2026-12-18",
+        "processId": "PR05",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_d6bcc076",
+        "date": "2026-12-18",
+        "processId": "PR06",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_56f83ab3",
+        "date": "2026-12-18",
+        "processId": "PR21",
+        "brandId": "B11",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_37a2cc03",
+        "date": "2026-12-18",
+        "processId": "PR22",
+        "brandId": "B11",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_1ef6684c",
+        "date": "2026-12-18",
+        "processId": "PR27",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_e9387d99",
+        "date": "2026-12-18",
+        "processId": "PR28",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_2e95e20b",
+        "date": "2026-12-19",
+        "processId": "PR07",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_84dfb4b7",
+        "date": "2026-12-19",
+        "processId": "PR08",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_f6cb3068",
+        "date": "2026-12-19",
+        "processId": "PR17",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_9c4958dd",
+        "date": "2026-12-19",
+        "processId": "PR18",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.923Z"
+      },
+      {
+        "id": "CV_b5fdd11e",
+        "date": "2026-12-19",
+        "processId": "PR24",
+        "brandId": "B12",
+        "empId": "E19",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_464a252e",
+        "date": "2026-12-19",
+        "processId": "PR31",
+        "brandId": "B16",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_6a024b38",
+        "date": "2026-12-19",
+        "processId": "PR32",
+        "brandId": "B16",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_ebb92162",
+        "date": "2026-12-19",
+        "processId": "PR41",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_d75b7d62",
+        "date": "2026-12-19",
+        "processId": "PR42",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_9a2653e2",
+        "date": "2026-12-20",
+        "processId": "PR02",
+        "brandId": "B01",
+        "empId": "E02",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_8d24f1d0",
+        "date": "2026-12-20",
+        "processId": "PR09",
+        "brandId": "B05",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_b9f912d2",
+        "date": "2026-12-20",
+        "processId": "PR10",
+        "brandId": "B05",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_c4bd649a",
+        "date": "2026-12-20",
+        "processId": "PR13",
+        "brandId": "B07",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_32f87c48",
+        "date": "2026-12-20",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_8f088c72",
+        "date": "2026-12-21",
+        "processId": "PR01",
+        "brandId": "B01",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.924Z"
+      },
+      {
+        "id": "CV_ad4790bb",
+        "date": "2026-12-21",
+        "processId": "PR13",
+        "brandId": "B07",
+        "empId": "E12",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.925Z"
+      },
+      {
+        "id": "CV_d065a0c4",
+        "date": "2026-12-21",
+        "processId": "PR15",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.925Z"
+      },
+      {
+        "id": "CV_db659553",
+        "date": "2026-12-21",
+        "processId": "PR16",
+        "brandId": "B08",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.926Z"
+      },
+      {
+        "id": "CV_0909c5d2",
+        "date": "2026-12-21",
+        "processId": "PR29",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.926Z"
+      },
+      {
+        "id": "CV_a15a3c89",
+        "date": "2026-12-21",
+        "processId": "PR30",
+        "brandId": "B15",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.926Z"
+      },
+      {
+        "id": "CV_85b4fafd",
+        "date": "2026-12-21",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.927Z"
+      },
+      {
+        "id": "CV_b2ff16ed",
+        "date": "2026-12-21",
+        "processId": "PR40",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.927Z"
+      },
+      {
+        "id": "CV_c4d20f45",
+        "date": "2026-12-22",
+        "processId": "PR07",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.927Z"
+      },
+      {
+        "id": "CV_e722e15b",
+        "date": "2026-12-22",
+        "processId": "PR08",
+        "brandId": "B04",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.927Z"
+      },
+      {
+        "id": "CV_8bcc105a",
+        "date": "2026-12-22",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.927Z"
+      },
+      {
+        "id": "CV_a11ed66e",
+        "date": "2026-12-23",
+        "processId": "PR03",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.927Z"
+      },
+      {
+        "id": "CV_59ce007b",
+        "date": "2026-12-23",
+        "processId": "PR04",
+        "brandId": "B02",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.928Z"
+      },
+      {
+        "id": "CV_151bcad4",
+        "date": "2026-12-23",
+        "processId": "PR19",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.928Z"
+      },
+      {
+        "id": "CV_8b747cb9",
+        "date": "2026-12-23",
+        "processId": "PR20",
+        "brandId": "B10",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.928Z"
+      },
+      {
+        "id": "CV_672707cb",
+        "date": "2026-12-23",
+        "processId": "PR24",
+        "brandId": "B12",
+        "empId": "E19",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.928Z"
+      },
+      {
+        "id": "CV_6f9aaf4b",
+        "date": "2026-12-23",
+        "processId": "PR33",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.928Z"
+      },
+      {
+        "id": "CV_ff3e3ac6",
+        "date": "2026-12-23",
+        "processId": "PR34",
+        "brandId": "B17",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.928Z"
+      },
+      {
+        "id": "CV_5fae4954",
+        "date": "2026-12-24",
+        "processId": "PR17",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.929Z"
+      },
+      {
+        "id": "CV_03fde50b",
+        "date": "2026-12-24",
+        "processId": "PR18",
+        "brandId": "B09",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.929Z"
+      },
+      {
+        "id": "CV_49f9b999",
+        "date": "2026-12-24",
+        "processId": "PR23",
+        "brandId": "B12",
+        "empId": "E20",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.929Z"
+      },
+      {
+        "id": "CV_9fd6b971",
+        "date": "2026-12-24",
+        "processId": "PR36",
+        "brandId": "B18",
+        "empId": "E28",
+        "mode": "auto",
+        "tier": "Same Brand & Free",
+        "createdAt": "2026-11-26T18:13:04.931Z"
+      },
+      {
+        "id": "CV_a02f035d",
+        "date": "2026-12-25",
+        "processId": "PR22",
+        "brandId": "B11",
+        "empId": "E10",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.931Z"
+      },
+      {
+        "id": "CV_8c57b485",
+        "date": "2026-12-25",
+        "processId": "PR31",
+        "brandId": "B16",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.931Z"
+      },
+      {
+        "id": "CV_1fcd6e03",
+        "date": "2026-12-26",
+        "processId": "PR27",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.932Z"
+      },
+      {
+        "id": "CV_40f5e62f",
+        "date": "2026-12-26",
+        "processId": "PR28",
+        "brandId": "B14",
+        "empId": "E17",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.932Z"
+      },
+      {
+        "id": "CV_c692fb3b",
+        "date": "2026-12-26",
+        "processId": "PR41",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.932Z"
+      },
+      {
+        "id": "CV_a476199c",
+        "date": "2026-12-26",
+        "processId": "PR42",
+        "brandId": "B21",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.932Z"
+      },
+      {
+        "id": "CV_69161f0b",
+        "date": "2026-12-27",
+        "processId": "PR05",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.932Z"
+      },
+      {
+        "id": "CV_4ed5ffbc",
+        "date": "2026-12-27",
+        "processId": "PR06",
+        "brandId": "B03",
+        "empId": "E01",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.933Z"
+      },
+      {
+        "id": "CV_6e95310c",
+        "date": "2026-12-27",
+        "processId": "PR43",
+        "brandId": "B22",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.933Z"
+      },
+      {
+        "id": "CV_2b64d28a",
+        "date": "2026-12-28",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.934Z"
+      },
+      {
+        "id": "CV_041c2729",
+        "date": "2026-12-28",
+        "processId": "PR40",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.937Z"
+      },
+      {
+        "id": "CV_3449ab15",
+        "date": "2026-12-29",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.938Z"
+      },
+      {
+        "id": "CV_addc1cdd",
+        "date": "2026-12-29",
+        "processId": "PR40",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.938Z"
+      },
+      {
+        "id": "CV_1b831058",
+        "date": "2026-12-30",
+        "processId": "PR39",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.938Z"
+      },
+      {
+        "id": "CV_67b9c508",
+        "date": "2026-12-30",
+        "processId": "PR40",
+        "brandId": "B20",
+        "empId": "E26",
+        "mode": "auto",
+        "tier": "Same Pod & Idle",
+        "createdAt": "2026-11-26T18:13:04.939Z"
+      }
+    ],
+    "generatedAt": "2026-11-26T18:13:04.939Z"
+  },
+  "governance": {
+    "stage": "draft",
+    "signoffs": {},
+    "publishedAt": null,
+    "publishedBy": null
+  },
+  "audit": [
+    {
+      "seq": 1,
+      "ts": "2026-11-26T18:13:04.939Z",
+      "actor": "Operations Manager",
+      "role": "Operations Manager",
+      "action": "SEED",
+      "category": "system",
+      "detail": "Sample workspace seeded: 34 employees, 22 brands, 44 processes.",
+      "prevHash": "GENESIS",
+      "hash": "f1186e3603af9defec5f2aa3095a6672bae53a4f2d4bec0307c11b35fa1a8cbd"
+    },
+    {
+      "seq": 2,
+      "ts": "2026-11-26T18:13:04.939Z",
+      "actor": "Operations Manager",
+      "role": "Operations Manager",
+      "action": "GENERATE",
+      "category": "roster",
+      "detail": "Roster 2026-12 generated with Balanced SLA strategy.",
+      "prevHash": "f1186e3603af9defec5f2aa3095a6672bae53a4f2d4bec0307c11b35fa1a8cbd",
+      "hash": "4f5e63e8dbf11e5d5c8ab9e0ab876b6507db0ad09fd4582a4b2226c6f5f4ea82"
+    }
+  ]
+}

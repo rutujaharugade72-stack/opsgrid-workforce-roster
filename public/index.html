@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpsGrid · Workforce &amp; SLA Operations Platform — Built by Rutuja Tanaji Harugade</title>
+  <meta name="description" content="OpsGrid: SLA-driven workforce roster, cross-cover engine, RBAC approvals and tamper-evident audit trail. Built by Rutuja Tanaji Harugade." />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/opsgrid.css" />
+</head>
+<body class="og" data-theme="dark">
+  <div id="app" class="app">
+    <header class="og-top">
+      <div class="og-brand">
+        <span class="og-logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <b>OpsGrid</b>
+        <span class="og-crumb">Datastraw D2C Operations <em>/</em> <span id="crumb-month">Dec 2026</span></span>
+      </div>
+      <div class="og-util">
+        <button class="btn btn-outline" id="btn-theme" title="Switch Theme">☀ Light</button>
+        <label class="og-act">Acting As <select id="actor" class="input"></select></label>
+        <button class="btn btn-outline" id="btn-audit">Audit Log <span id="audit-count" class="side-count"></span> <span id="audit-badge" class="og-verify"></span></button>
+        <span class="og-sync"><span class="dot"></span> DB Synced</span>
+      </div>
+    </header>
+    <nav class="og-tabs" id="nav">
+      <button data-view="dashboard" class="nav-item active">Command Center</button>
+      <button data-view="roster" class="nav-item">Master Roster</button>
+      <button data-view="conflicts" class="nav-item">SLA Conflicts <span class="badge-red" id="conflict-badge">0</span></button>
+      <button data-view="compare" class="nav-item">Strategy Lab</button>
+      <button data-view="workload" class="nav-item">Workload &amp; Fairness</button>
+      <button data-view="setup" class="nav-item">Org Setup</button>
+      <button data-view="design" class="nav-item">System Design</button>
+    </nav>
+    <main class="main og-main">
+      <section class="view" id="view-dashboard"></section>
+      <section class="view hidden" id="view-roster"></section>
+      <section class="view hidden" id="view-conflicts"></section>
+      <section class="view hidden" id="view-compare"></section>
+      <section class="view hidden" id="view-workload"></section>
+      <section class="view hidden" id="view-setup"></section>
+      <section class="view hidden" id="view-design"></section>
+    </main>
+    <footer class="og-foot">OpsGrid · Workforce &amp; SLA Operations Platform — Built by Rutuja Tanaji Harugade</footer>
+  </div>
+
+  <div class="drawer-backdrop hidden" id="drawer-backdrop"></div>
+  <aside class="drawer hidden" id="drawer">
+    <div class="drawer-head">
+      <div><h3>Immutable Audit &amp; Notification Log</h3><div class="muted" id="audit-verify"></div></div>
+      <button class="icon-btn" id="drawer-close" aria-label="Close">✕</button>
+    </div>
+    <div class="drawer-body" id="audit-list"></div>
+  </aside>
+  <div class="toast hidden" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

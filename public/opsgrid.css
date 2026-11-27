@@ -1,0 +1,654 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
+:root, body[data-theme="dark"] {
+  --og-bg: #090d16;
+  --og-surface: #111827;
+  --og-elevated: #161f33;
+  --og-subtle: #1e293b;
+  --og-border: #1f2937;
+  --og-border-strong: #334155;
+  --og-text: #f8fafc;
+  --og-muted: #94a3b8;
+  --og-emerald: #10b981;
+  --og-emerald-hover: #059669;
+  --og-emerald-soft: rgba(16, 185, 129, 0.14);
+  --og-emerald-ring: rgba(16, 185, 129, 0.35);
+  --og-danger: #f87171;
+  --og-warn: #fbbf24;
+  --og-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.45);
+}
+
+body[data-theme="light"] {
+  --og-bg: #f1f5f9;
+  --og-surface: #ffffff;
+  --og-elevated: #ffffff;
+  --og-subtle: #f8fafc;
+  --og-border: #e2e8f0;
+  --og-border-strong: #cbd5e1;
+  --og-text: #0f172a;
+  --og-muted: #475569;
+  --og-emerald: #0f766e;
+  --og-emerald-hover: #115e59;
+  --og-emerald-soft: #f0fdfa;
+  --og-emerald-ring: #99f6e4;
+  --og-danger: #dc2626;
+  --og-warn: #d97706;
+  --og-shadow: 0 4px 14px -2px rgba(15, 23, 42, 0.07);
+}
+
+body.og {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--og-bg);
+  color: var(--og-text);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body.og .app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Tier 1: Top Utility Header */
+.og-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 32px;
+  background: var(--og-surface);
+  border-bottom: 1px solid var(--og-border);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.og-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.og-brand b {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--og-text);
+}
+
+.og-logo {
+  display: inline-grid;
+  grid-template-columns: repeat(2, 8px);
+  grid-template-rows: repeat(2, 8px);
+  gap: 2.5px;
+  padding: 5px;
+  background: linear-gradient(135deg, #10b981, #047857);
+  border-radius: 7px;
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.35);
+}
+
+.og-logo i {
+  display: block;
+  background: #ffffff;
+  border-radius: 1.5px;
+}
+
+.og-logo i:nth-child(4) {
+  background: #a7f3d0;
+}
+
+.og-crumb {
+  font-size: 13px;
+  color: var(--og-muted);
+  padding-left: 10px;
+  border-left: 1px solid var(--og-border-strong);
+}
+
+.og-crumb em {
+  font-style: normal;
+  margin: 0 6px;
+  opacity: 0.6;
+}
+
+.og-util {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.og-act {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--og-muted);
+  margin: 0;
+}
+
+.og-verify {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--og-emerald-soft);
+  color: var(--og-emerald);
+  border: 1px solid var(--og-emerald-ring);
+}
+
+.og-sync {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--og-emerald-soft);
+  color: var(--og-emerald);
+  border: 1px solid var(--og-emerald-ring);
+}
+
+.og-sync .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+
+/* Tier 2: Horizontal Navigation Tabs */
+.og-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 32px;
+  background: var(--og-surface);
+  border-bottom: 1px solid var(--og-border);
+  overflow-x: auto;
+}
+
+.og-tabs .nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 15px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--og-muted);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.og-tabs .nav-item:hover {
+  color: var(--og-text);
+  background: var(--og-subtle);
+}
+
+.og-tabs .nav-item.active {
+  color: var(--og-emerald);
+  font-weight: 600;
+  background: transparent;
+  border-bottom-color: var(--og-emerald);
+}
+
+/* Full-Width Workspace Container (Fixes Narrow Centered Column) */
+.og-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1600px !important;
+  margin: 0 auto;
+  padding: 24px 32px 44px;
+}
+
+.og-main .view,
+.og-main .view > div {
+  max-width: 100% !important;
+  width: 100%;
+}
+
+/* Cards, Panels & Surfaces */
+body.og .card,
+body.og .kpi,
+body.og .panel,
+body.og .box,
+body.og .drawer {
+  background: var(--og-surface) !important;
+  color: var(--og-text) !important;
+  border: 1px solid var(--og-border) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--og-shadow) !important;
+}
+
+body.og .kpi {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 20px !important;
+}
+
+body.og .kpi::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--og-emerald), transparent);
+  opacity: 0.75;
+}
+
+/* Tabular Monospace Metrics */
+body.og .kpi-num,
+body.og .mono,
+body.og td,
+body.og code {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Inputs, Selects & Buttons */
+body.og select,
+body.og input,
+body.og .input {
+  background: var(--og-elevated) !important;
+  color: var(--og-text) !important;
+  border: 1px solid var(--og-border-strong) !important;
+  border-radius: 8px !important;
+  padding: 7px 11px;
+}
+
+body.og .btn-outline {
+  background: var(--og-elevated) !important;
+  color: var(--og-text) !important;
+  border: 1px solid var(--og-border-strong) !important;
+  border-radius: 8px !important;
+}
+
+body.og .btn-outline:hover {
+  background: var(--og-subtle) !important;
+  border-color: var(--og-emerald) !important;
+}
+
+body.og .btn-primary,
+body.og #btn-generate {
+  background: var(--og-emerald) !important;
+  border-color: var(--og-emerald) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  border-radius: 8px !important;
+}
+
+body.og .btn-primary:hover,
+body.og #btn-generate:hover {
+  background: var(--og-emerald-hover) !important;
+}
+
+/* Tables & Roster Matrix in Dark/Light Theme */
+body.og table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+body.og th {
+  background: var(--og-subtle) !important;
+  color: var(--og-muted) !important;
+  border-bottom: 1px solid var(--og-border) !important;
+}
+
+body.og td {
+  border-bottom: 1px solid var(--og-border) !important;
+}
+
+body.og .muted {
+  color: var(--og-muted) !important;
+}
+
+/* Footer */
+.og-foot {
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 12.5px;
+  color: var(--og-muted);
+  border-top: 1px solid var(--og-border);
+  background: var(--og-surface);
+}
+/* Single-Row Governance & Control Strip */
+body.og .og-strip {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  padding: 14px 20px !important;
+  margin-bottom: 20px;
+}
+
+body.og .og-strip .pipeline {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 8px;
+  padding: 0 14px;
+  border-left: 1px solid var(--og-border-strong);
+  border-right: 1px solid var(--og-border-strong);
+}
+
+body.og .og-strip .step {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--og-muted);
+  white-space: nowrap;
+}
+
+body.og .og-strip .step::before,
+body.og .og-strip .step::after {
+  display: none !important;
+}
+
+body.og .og-strip .step.current {
+  color: var(--og-text);
+  font-weight: 600;
+}
+
+body.og .og-strip .step.done {
+  color: var(--og-emerald);
+}
+
+body.og .og-strip .step .bub {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: var(--og-subtle);
+  color: var(--og-muted);
+  border: 1px solid var(--og-border-strong);
+}
+
+body.og .og-strip .step.current .bub {
+  background: var(--og-emerald);
+  color: #ffffff;
+  border-color: var(--og-emerald);
+  box-shadow: 0 0 0 3px var(--og-emerald-soft);
+}
+
+body.og .og-strip .step.done .bub {
+  background: var(--og-emerald-soft);
+  color: var(--og-emerald);
+  border-color: var(--og-emerald-ring);
+}
+
+/* Pod Sign-Off Pills in Dark & Light Mode */
+body.og .pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+body.og .pill {
+  padding: 6px 12px !important;
+  border-radius: 999px !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  background: var(--og-elevated) !important;
+  color: var(--og-text) !important;
+  border: 1px solid var(--og-border-strong) !important;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+body.og .pill:hover {
+  border-color: var(--og-emerald) !important;
+  background: var(--og-subtle) !important;
+}
+
+body.og .pill.signed {
+  background: var(--og-emerald-soft) !important;
+  color: var(--og-emerald) !important;
+  border-color: var(--og-emerald-ring) !important;
+}
+
+/* Pod SLA Health 2x2 Mini-Card Grid */
+body.og .og-pod {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 14px 16px;
+  margin-top: 10px;
+  background: var(--og-elevated);
+  border: 1px solid var(--og-border-strong);
+  border-left: 3px solid var(--og-emerald);
+  border-radius: 10px;
+}
+
+body.og .og-pod.gap {
+  border-left-color: var(--og-danger);
+}
+
+body.og .og-pod b {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 20px;
+  color: var(--og-emerald);
+}
+
+body.og .og-pod.gap b {
+  color: var(--og-danger);
+}
+/* Fix Hardcoded White Surfaces in Dark Mode (Conflicts, Simulator, System Design, Roster) */
+body.og .issue,
+body.og .conflict-card,
+body.og .cover-opt,
+body.og .cover-row,
+body.og .candidate,
+body.og .sim-out,
+body.og .sim-box,
+body.og .arch-box,
+body.og .callout,
+body.og .note,
+body.og .subcard,
+body.og .list-item,
+body.og [class*="issue"],
+body.og [class*="cover"],
+body.og [class*="sim-"],
+body.og #view-design .card > div:first-of-type {
+  background-color: var(--og-elevated) !important;
+  color: var(--og-text) !important;
+  border-color: var(--og-border-strong) !important;
+}
+
+/* Ensure Headings & Bold Labels Inside All Cards Have High Contrast */
+body.og .card h1,
+body.og .card h2,
+body.og .card h3,
+body.og .card h4,
+body.og .card strong,
+body.og .card b,
+body.og .issue *,
+body.og .cover-opt *,
+body.og .sim-out * {
+  color: var(--og-text);
+}
+
+body.og .card .muted,
+body.og .issue .muted,
+body.og .cover-opt .muted {
+  color: var(--og-muted) !important;
+}
+
+/* Keep P1/P2/P3 Status Badges & Emerald Buttons Crisp */
+body.og .badge-red,
+body.og .p1 {
+  color: #ffffff !important;
+}
+
+/* Master Roster Sticky Columns & Group Headers in Dark Mode */
+body.og .roster-wrap,
+body.og .matrix-wrap,
+body.og .table-wrap {
+  background: var(--og-surface) !important;
+  border: 1px solid var(--og-border) !important;
+  border-radius: 12px;
+}
+
+body.og td.sticky,
+body.og th.sticky,
+body.og .group-row td {
+  background: var(--og-elevated) !important;
+  color: var(--og-text) !important;
+}
+
+/* Keep Shift Cells Readable Across Both Themes */
+body[data-theme="dark"] td.cell.W {
+  background: #111827 !important;
+  color: #64748b !important;
+}
+/* Fix Remaining Small Badges, Avatars & Simulator Result Box in Dark Mode */
+body.og .tag,
+body.og .chip,
+body.og .pill-sm,
+body.og .badge,
+body.og .avatar,
+body.og .initials,
+body.og .meta-pill,
+body.og .sim-result,
+body.og .sim-preview,
+body.og .sim-empty,
+body.og #sim-out,
+body.og #sim-result,
+body.og #view-conflicts .card > div:last-child {
+  background-color: var(--og-subtle) !important;
+  color: var(--og-text) !important;
+  border: 1px solid var(--og-border-strong) !important;
+}
+
+/* Red P1 Critical Badge Contrast */
+body.og .badge-red,
+body.og .sev-p1,
+body.og .p1-badge {
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+  border-color: #ef4444 !important;
+}
+
+/* Master Roster Sticky Left Column & Pod Group Headers in Dark Mode */
+body[data-theme="dark"] #view-roster td:first-child,
+body[data-theme="dark"] #view-roster th:first-child,
+body[data-theme="dark"] #view-roster tr.group td,
+body[data-theme="dark"] #view-roster tr.pod-row td,
+body[data-theme="dark"] #view-roster tr.subhead td {
+  background-color: #161f33 !important;
+  color: #f8fafc !important;
+  border-color: #1f2937 !important;
+}
+
+body[data-theme="dark"] #view-roster tfoot td,
+body[data-theme="dark"] #view-roster tr.summary td,
+body[data-theme="dark"] #view-roster tr:last-child td:first-child {
+  background-color: #0f172a !important;
+  color: #94a3b8 !important;
+}
+/* Universal Dark Mode Override for Remaining Hardcoded Light Backgrounds */
+body[data-theme="dark"] #view-setup form,
+body[data-theme="dark"] #view-setup .form-row,
+body[data-theme="dark"] #view-setup .subtabs,
+body[data-theme="dark"] #view-setup tr:hover td,
+body[data-theme="dark"] #view-conflicts span,
+body[data-theme="dark"] #view-conflicts div[style*="background"],
+body[data-theme="dark"] #view-conflicts .card > div > div:last-child,
+body[data-theme="dark"] #view-roster #roster-conflicts div,
+body[data-theme="dark"] .subtab,
+body[data-theme="dark"] .tab-bar,
+body[data-theme="dark"] .empty,
+body[data-theme="dark"] .hint,
+body[data-theme="dark"] .banner {
+  background-color: var(--og-elevated) !important;
+  color: var(--og-text) !important;
+  border-color: var(--og-border-strong) !important;
+}
+
+/* Fix White Active Sub-Tab & Table Row Hover in Org Setup */
+body[data-theme="dark"] #view-setup button.active,
+body[data-theme="dark"] #view-conflicts button.active {
+  background-color: var(--og-emerald) !important;
+  color: #ffffff !important;
+  border-color: var(--og-emerald) !important;
+}
+
+body[data-theme="dark"] tbody tr:hover td {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+}
+
+/* Fix Simulator Result Box & Small Badges in SLA Conflicts */
+body[data-theme="dark"] #view-conflicts .sim-panel > div:last-child,
+body[data-theme="dark"] #view-conflicts [id*="sim"] {
+  background-color: #0f172a !important;
+  color: #94a3b8 !important;
+  border: 1px dashed #334155 !important;
+}
+
+body[data-theme="dark"] #view-conflicts .sev,
+body[data-theme="dark"] #view-conflicts .tag-p1 {
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+/* Highlight Active Sub-Tab in Org Setup & SLA Conflicts */
+body[data-theme="dark"] #view-setup [aria-selected="true"],
+body[data-theme="dark"] #view-setup .tab.active,
+body[data-theme="dark"] #view-setup .subtab.active,
+body[data-theme="dark"] #view-setup nav button:first-child:not(:focus) {
+  color: var(--og-emerald) !important;
+  font-weight: 700 !important;
+  border-bottom: 2px solid var(--og-emerald) !important;
+}
+/* Full-Width Edge-to-Edge Layout (Removes Left & Right Margins) */
+body.og .main,
+body.og .og-main,
+body.og .view,
+body.og #view-dashboard,
+body.og #view-roster,
+body.og #view-conflicts,
+body.og #view-compare,
+body.og #view-workload,
+body.og #view-setup,
+body.og #view-design {
+  max-width: none !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+/* Arrange Pod SLA Health into a 2x2 Grid Instead of 4 Tall Stacked Bars */
+body.og #view-dashboard .card:has(.og-pod) {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+
+body.og #view-dashboard .card:has(.og-pod) > h3,
+body.og #view-dashboard .card:has(.og-pod) > .card-head,
+body.og #view-dashboard .card:has(.og-pod) > div:first-child:not(.og-pod) {
+  grid-column: 1 / -1 !important;
+}
+
+body.og .og-pod {
+  margin-top: 0 !important;
+}
