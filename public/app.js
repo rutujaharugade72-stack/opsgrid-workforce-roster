@@ -136,6 +136,17 @@
           <button class="btn btn-outline" id="btn-brief" style="width:100%;margin-bottom:10px">Copy Daily Standup Briefing</button>
           <div class="feed">${S.audit.slice(0, 10).map(feedItem).join('')}</div></div>
       </div>`;
+    $('#btn-generate').onclick = () => {
+      const mVal = document.getElementById('month').value || S.roster.month;
+      const sVal = document.getElementById('strategy').value || 'balanced';
+      mutate('POST', '/api/generate', { month: mVal, strategy: sVal }, `Generated ${mVal} roster (${sVal})`);
+    };
+    $('#btn-reset').onclick = () => {
+      if (confirm('Reset all sample data, clear manual locks and regenerate?')) {
+        const mVal = document.getElementById('month').value || S.roster.month;
+        mutate('POST', '/api/reset', { month: mVal }, `Sample data reset for ${mVal}`);
+      }
+    };
     $('#chart').onclick = (ev) => { const w = ev.target.closest('.bar-wrap.gap'); if (!w) return; ui.dateFilter = w.dataset.day; ui.conflictTab = 'blocking'; go('conflicts'); };
     document.querySelectorAll('[data-signoff]').forEach((b) => { b.onclick = () => mutate('POST', '/api/signoff', { podId: b.dataset.signoff }, 'Pod signed off'); });
     $('#btn-publish').onclick = () => mutate('POST', '/api/publish', {}, 'Roster published');

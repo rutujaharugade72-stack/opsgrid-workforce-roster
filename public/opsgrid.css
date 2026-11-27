@@ -718,3 +718,39 @@ body.og[data-theme="light"] td.cell.W {
   background: #10b981;
   color: #ffffff;
 }
+/* Smooth Animations for Chart Bars, KPI Cards & View Transitions */
+@keyframes ogFadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body.og .view:not(.hidden) {
+  animation: ogFadeSlide 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.og .bar {
+  transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, transform 0.2s ease !important;
+}
+
+body.og .bar-wrap:hover .bar {
+  transform: scaleY(1.04);
+  filter: brightness(1.15);
+}
+
+body.og .kpi,
+body.og .og-pod,
+body.og .plan {
+  transition: transform 0.22s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+body.og .kpi:hover,
+body.og .og-pod:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
